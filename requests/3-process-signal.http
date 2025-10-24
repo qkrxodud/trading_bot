@@ -1,0 +1,3 @@
+### 수동 거래 신호 처리 (Manual Trading Signal Processing)
+POST http://127.0.0.1:8080/api/trading-bot/process/KRW-BTC
+Content-Type: application/json
